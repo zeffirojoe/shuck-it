@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Shuck It</title>
+<meta name="description" content="Gather oysters, shuck them, sell the pearls, and find out what is asleep at the bottom of the sea.">
+<meta property="og:title" content="Shuck It">
+<meta property="og:description" content="Gather oysters, shuck them, sell the pearls, and find out what is asleep at the bottom of the sea.">
+<meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/shuck-it.jpg">
+<meta name="theme-color" content="#0e4c68">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Cpath%20d%3D'M2%2018C2%208%209%203%2016%203s14%205%2014%2015z'%20fill%3D'%235f7f92'%2F%3E%3Cpath%20d%3D'M2%2019h28c0%206-7%2010-14%2010S2%2025%202%2019z'%20fill%3D'%239db9c6'%2F%3E%3Ccircle%20cx%3D'16'%20cy%3D'19'%20r%3D'5'%20fill%3D'%23ffe2a6'%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style-f61383da8e.css">
+</head>
+<body data-mode="">
+<canvas id="view" tabindex="0" aria-label="Shuck It"></canvas>
+
+<div id="pads" hidden><div id="stick" hidden><i></i></div><div id="buttons"></div></div>
+<p id="grab">Click to carry on</p>
+
+<main id="start">
+  <div class="card">
+    <h1>Shuck It</h1>
+    <p class="say">Gather oysters, shuck them with good timing, sell the pearls, and see how deep it goes.</p>
+    <button id="begin" data-go="Hit the beach" disabled><span>Loading 0%</span></button>
+    <p class="keys mouse">WASD to walk, mouse to look, Space to jump or swim
+E or click to use things, G for goals, Q to pause</p>
+    <p class="keys thumbs">Left thumb to walk, right thumb to look
+Hold Use to keep gathering, hold Jump to swim up</p>
+    <p class="keep">Your progress is saved in this browser.</p>
+  </div>
+</main>
+
+<section id="turn"><p>Turn your phone sideways to play</p></section>
+<section class="over" id="other" hidden><div><h2>Playing in another tab</h2><p>This tab has stopped so it can’t write over your progress.</p><button>Play here instead</button></div></section>
+<section class="over" id="full" hidden><div><h2>Progress isn’t being saved</h2><p>This browser won’t let the game store anything, perhaps because it’s a private window. You can still play.</p><button>Carry on</button></div></section>
+<section class="over" id="lost" hidden><div><h2>The picture was lost</h2><p>The graphics card dropped the game. Your progress is saved.</p><button>Open it again</button></div></section>
+<script>window.GAME = {"slug":"shuck-it","engine":"engine-e74acecb5e","pack":"game-4e01c4d22f.pck","shaders":"shaders-877cee8dd4.json","sizes":{"engine-e74acecb5e.wasm":32012415,"game-4e01c4d22f.pck":7357480},"touch":{"WALK":{"walk":true,"buttons":[["cancel","Pause"],["goals","Goals"],["jump","Jump"],["interact","Use",true]]},"SHUCK":{"buttons":[["cancel","Leave"]]},"GIANT":{"buttons":[["cancel","Leave"]]},"ENDING":{"buttons":[["cancel","Skip"]]}}};</script>
+<script type="module" src="page-e6b551584d.js"></script>
+</body>
+</html>
