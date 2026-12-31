@@ -10,13 +10,18 @@
 <meta property="og:image" content="https://zeffirojoe.github.io/browser-games/covers/shuck-it.jpg">
 <meta name="theme-color" content="#0e4c68">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Cpath%20d%3D'M2%2018C2%208%209%203%2016%203s14%205%2014%2015z'%20fill%3D'%235f7f92'%2F%3E%3Cpath%20d%3D'M2%2019h28c0%206-7%2010-14%2010S2%2025%202%2019z'%20fill%3D'%239db9c6'%2F%3E%3Ccircle%20cx%3D'16'%20cy%3D'19'%20r%3D'5'%20fill%3D'%23ffe2a6'%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="style-f61383da8e.css">
+<link rel="stylesheet" href="style-0a88abc5d7.css">
 </head>
 <body data-mode="">
+<div id="stage">
 <canvas id="view" tabindex="0" aria-label="Shuck It"></canvas>
 
 <div id="pads" hidden><div id="stick" hidden><i></i></div><div id="buttons"></div></div>
 <p id="grab">Click to carry on</p>
+<section class="over" id="other" hidden><div><h2>Playing in another tab</h2><p>This tab has stopped so it can’t write over your progress.</p><button>Play here instead</button></div></section>
+<section class="over" id="full" hidden><div><h2>Progress isn’t being saved</h2><p>This browser won’t let the game store anything, perhaps because it’s a private window. You can still play.</p><button>Carry on</button></div></section>
+<section class="over" id="lost" hidden><div><h2>The picture was lost</h2><p>The graphics card dropped the game. Your progress is saved.</p><button>Open it again</button></div></section>
+</div>
 
 <main id="start">
   <div class="card">
@@ -31,11 +36,8 @@ Hold Use to keep gathering, hold Jump to swim up</p>
   </div>
 </main>
 
-<section id="turn"><p>Turn your phone sideways to play</p></section>
-<section class="over" id="other" hidden><div><h2>Playing in another tab</h2><p>This tab has stopped so it can’t write over your progress.</p><button>Play here instead</button></div></section>
-<section class="over" id="full" hidden><div><h2>Progress isn’t being saved</h2><p>This browser won’t let the game store anything, perhaps because it’s a private window. You can still play.</p><button>Carry on</button></div></section>
-<section class="over" id="lost" hidden><div><h2>The picture was lost</h2><p>The graphics card dropped the game. Your progress is saved.</p><button>Open it again</button></div></section>
-<script>window.GAME = {"slug":"shuck-it","engine":"engine-e74acecb5e","pack":"game-4e01c4d22f.pck","shaders":"shaders-877cee8dd4.json","sizes":{"engine-e74acecb5e.wasm":32012415,"game-4e01c4d22f.pck":7357480},"touch":{"WALK":{"walk":true,"buttons":[["cancel","Pause"],["goals","Goals"],["jump","Jump"],["interact","Use",true]]},"SHUCK":{"buttons":[["cancel","Leave"]]},"GIANT":{"buttons":[["cancel","Leave"]]},"ENDING":{"buttons":[["cancel","Skip"]]}}};</script>
-<script type="module" src="page-e6b551584d.js"></script>
+<p id="turn">Turn your phone sideways</p>
+<script>window.GAME = {"slug":"shuck-it","engine":"engine-359bb89a86","pack":"game-2b4b78a612.pck","shaders":"shaders-877cee8dd4.json","sizes":{"engine-359bb89a86.wasm":32012415,"game-2b4b78a612.pck":7357272},"touch":{"WALK":{"walk":true,"buttons":[["cancel","Pause"],["goals","Goals"],["jump","Jump"],["interact","Use",true]]},"SHUCK":{"buttons":[["cancel","Leave"]]},"GIANT":{"buttons":[["cancel","Leave"]]},"ENDING":{"buttons":[["cancel","Skip"]]}}};</script>
+<script type="module" src="page-525b81df39.js"></script>
 </body>
 </html>
